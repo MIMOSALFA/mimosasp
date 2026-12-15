@@ -1,0 +1,6 @@
+{
+  "name": "Formshift",
+  "description": "Convert any public Google Form into an interactive web app and export a free standalone HTML page with direct response sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
